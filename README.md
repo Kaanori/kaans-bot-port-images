@@ -1,0 +1,96 @@
+# Kaan's Bot Port
+
+**A native C# bot for offline Diablo II: Resurrected on Linux, playing the Reimagined mod.**
+
+[State](#state) · [What it does](#what-it-does) · [In game](#in-game) · [Mods](#mods) · [Compatibility](#compatibility) · [Credits](#credits)
+
+One .NET program reads the offline game's state, decides in C# and plays through clicks and keystrokes inside a dedicated
+Gamescope window. It needs no script engine and no scripts folder.
+
+![The bot's Necromancer fights the Summoner in the Arcane Sanctuary, with the active quest, stats, skills and plan drawn over the game](images/summoner.jpg)
+
+> **Development build · offline single player only.** This page holds the description and the screenshots. The source code and
+> the mod package are not public at the moment.
+
+## State
+
+As of 25 December 2026, 00:50.
+
+- A summoner Necromancer started at level 1 with it and is level 30 in Normal. Duriel is dead, and she
+  is in Act 3.
+- A copy of a level 95 Necromancer played Hell for 8 minutes, from the Blood Moor to the Countess, without dying. Longer
+  runs and the act bosses of Hell are still to come.
+- The Warlock module exists. Work on it is paused.
+- The other classes have no module yet.
+- The rewrite is not finished. Only its script based predecessor has finished Normal and Nightmare so far.
+
+## What it does
+
+| Situation | Response |
+| --- | --- |
+| Gear, charms, runes or gems lie in the shared stash | Every character uses them. Nothing from the shared pages is sold. |
+| Parts for the Horadric Cube are there | Fills sockets, enchants, upgrades and makes gear when the result is worth its parts. Runes from Pul up and the mod's tokens are never used. |
+| The mod's Gem Bag and Keychain are of use | It buys a Gem Bag when gold is plenty and puts in the gems a recipe worth its parts needs. Keys go into the Keychain, not seen in game yet. |
+| A find does not fit, but enough cells lie free apart | The bag is packed closer on the spot, while no enemy is near. Not seen in game yet. |
+| A unique charm may be carried only once in its group | It carries the better one and leaves the other. Not seen in game yet. |
+| Her gear gives a helpful skill of another class | It is cast beside the build's own, once no enemy is near. Not seen in game yet. |
+| Enemies close in on her in a fight | She steps back while her summons hold them. |
+| No quest of Hell is left that can be done | She farms gear, a new game for each trip, where the drops are expected to better it most in the time. Not seen in game yet. |
+| A shaman stands behind his Fallen | He is killed first, or he raises them again. |
+| A Diablo seal stays shut | The place is cleared and the seal clicked again, twice at most. Not seen in game yet. |
+| A cinematic plays | It is skipped. |
+| Someone gives a quest speech | It is skipped. If the quest does not move on, it is heard in full the next time. Not seen in game yet. |
+| Life falls faster than the potions heal | The game is left through Save and Exit, and the bot tries again. |
+
+Seen in game on 24 December 2026: rubies set into two pieces of armor, and unique boots, rings and a pair of enchanted gloves
+made in the cube for the mercenary.
+
+## In game
+
+| In Lut Gholein, with the army | Fighting Devourers in the Canyon of the Magi | At the stash, crafting in the cube |
+| --- | --- | --- |
+| [![The Necromancer and the summoned army in Lut Gholein](images/lut-gholein.jpg)](images/lut-gholein.jpg) | [![A Devourer dies between the summons in the Canyon of the Magi](images/canyon-of-the-magi.jpg)](images/canyon-of-the-magi.jpg) | [![The stash and the thirteen by ten inventory with the Horadric Cube](images/stash.jpg)](images/stash.jpg) |
+
+## Mods
+
+The bot plays one combined package, **`ReimaginedKaan5x`**. It is built from these mods:
+
+| Mod | Version | What it brings |
+| --- | --- | --- |
+| [D2R Reimagined](https://www.nexusmods.com/diablo2resurrected/mods/503) | 3.1.0 | The base: skills, items, cube recipes, mercenary gear and a larger stash and backpack. |
+| [Increase Monster Density](https://www.nexusmods.com/diablo2resurrected/mods/184) | 1.1 | More monsters. Played with 2×. The 5 in the package's name is from its first build. |
+| [Perfect Drops](https://www.nexusmods.com/diablo2resurrected/mods/182) | 1.11 | Items drop with their best rolls. |
+| [Summon Skeleton Warrior and Mages without a Corpse in Town](https://www.nexusmods.com/diablo2resurrected/mods/1152) | 1.0.25 | Skeletons and mages are raised without a corpse. Adapted to Reimagined. |
+
+Changed on top of them:
+
+- The backpack holds 13 × 10 cells instead of 10 × 8.
+- The number of skeleton warriors grows with the skill's level.
+- The Necromancer's Teeth seek their targets.
+- The magic find, experience and sunder potions last 2 hours instead of 2 minutes.
+- Carrying many charms has no penalty.
+
+
+## Compatibility
+
+| | Works with | Notes |
+| --- | --- | --- |
+| Game | Diablo II: Resurrected 3.4.95041 from Steam, offline | Other versions are untested. A game update can stop the bot. |
+| Mod | `ReimaginedKaan5x`, made from Reimagined 3.1.0 | The bot checks the mod's tables at the start and refuses any other mod, plain Reimagined and the game without mods included. |
+| Monster density | Any whole multiple of Reimagined's own | 2× is played. |
+| Class | Necromancer | The Warlock's module is paused. |
+| System | Linux with Proton and Gamescope | Played with Proton-CachyOS 11.0 and Gamescope 3.17.0. The bot does not run on Windows. |
+| Screen | 3840 × 2160 at 60 Hz | Other sizes are untested. |
+| Online play | No | Offline single player only. |
+
+Combining other mods with the package is untested. Installing the listed mods one over the other does not give the same
+package: they replace each other's tables. All packages made from Reimagined 3.1.0 share the save folder `ReimaginedThree`,
+so back it up first.
+
+## Credits
+
+Based on [ffMathy/d2dotnet](https://github.com/ffMathy/d2dotnet) (MIT license). The predecessor ran the scripts of
+[blizzhackers/kolbot-SoloPlay](https://github.com/blizzhackers/kolbot-SoloPlay) (GNU GPL version 3).
+
+Diablo II: Resurrected and the in-game artwork shown in the screenshots belong to their respective rights holders. This is an
+independent fan project.
