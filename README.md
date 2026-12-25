@@ -7,19 +7,20 @@
 One .NET program reads the offline game's state, decides in C# and plays through clicks and keystrokes inside a dedicated
 Gamescope window. It needs no script engine and no scripts folder.
 
-![The bot's Necromancer fights the Summoner in the Arcane Sanctuary, with the active quest, stats, skills and plan drawn over the game](images/summoner.jpg)
+![Level 95 in Hell: the Necromancer and the army fight the Summoner in the Arcane Sanctuary, with quest times on the left and stats, skills and plan on the right](images/summoner.jpg)
 
 > **Development build · offline single player only.** This page holds the description and the screenshots. The source code and
 > the mod package are not public at the moment.
 
 ## State
 
-As of 25 December 2026, 12:01.
+As of 25 December 2026, 16:20.
 
-- A summoner Necromancer started at level 1 with it and has finished Normal and Nightmare. Baal died in
-  Nightmare on 25 December 2026, with her at level 82. She plays the Iron Golem build. Hell is next.
-- A copy of a level 95 Necromancer played Hell for 8 minutes, from the Blood Moor to the Countess, without dying. Longer
-  runs and the act bosses of Hell are still to come.
+- A summoner Necromancer started at level 1 with it and has finished Normal and Nightmare. Baal died in Nightmare on
+  25 December 2026, with her at level 82.
+- She is level 95 in Hell now. Act 1 is done up to Andariel, and in Act 2 the Summoner is dead. The Seven Tombs are next.
+  She has died in Hell a few times on the way.
+- She plays the Iron Golem build with a large army of skeletons, mages and revived monsters.
 - The Warlock module exists. Work on it is paused.
 - The other classes have no module yet.
 - The rewrite is not finished, and Hell has not been played through yet.
@@ -35,7 +36,17 @@ As of 25 December 2026, 12:01.
 | A unique charm may be carried only once in its group | It carries the better one and leaves the other. Not seen in game yet. |
 | Her gear gives a helpful skill of another class | It is cast beside the build's own, once no enemy is near. Not seen in game yet. |
 | Enemies close in on her in a fight | She steps back while her summons hold them: on foot, as a teleport would call the army off its fight. |
+| Her army fights | She stays behind it, picks up finds that lie near and free, and raises what is missing. |
+| Many skeletons are missing | One cast raises all of them, and those that stand stay. Works in town and in the field; single ones are still raised one by one in a fight. |
+| Enemies are immune to her attacks | She stays with her army and supports it. Being tuned. |
+| Summons walk round corners | They use the game's own A* path search. They can still get stuck behind walls; work on that goes on. |
+| A monster casts a nova where it dies | She keeps her distance from it. Being tuned. |
 | Fire or poison lies on the ground | She steps just out of it and does not go back in while it lasts. Still being tuned. |
+| The shared stash is in disorder | Each kind of item goes to its own page, a few seconds at each visit to town. The first big clean-up stopped early in game; a fix is being made. |
+| The bag is full and a better find lies there | She drops what was only going to be sold. |
+| A find lies far off | Ordinary finds are left. She turns back only for uniques, set items, runes, gems and the like. |
+| A new version of the bot is ready | It takes over in town while the game keeps running. |
+| Quests are timed | The overlay shows each quest's time against its best one, like a speedrun's splits. |
 | Her gear gives Teleport | She uses it on the way. |
 | She hangs somewhere | Press **Insert** in the game's window: she drops what she is at and tries again. The third press in a row starts a new game. Not seen in game yet. |
 | The player wants runs to Baal | She does as many as asked for, then goes back to where she played. Being tested. |
@@ -70,6 +81,8 @@ Changed on top of them:
 
 - The backpack holds 13 × 10 cells instead of 10 × 8.
 - The number of skeleton warriors grows with the skill's level.
+- Skeletal mages have no fixed upper limit any more.
+- One cast can raise the whole rank of skeletons or mages that is missing.
 - The magic find, experience and sunder potions last 2 hours instead of 2 minutes.
 - Carrying many charms has no penalty.
 
