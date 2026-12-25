@@ -4,6 +4,8 @@
 
 [State](#state) · [What it does](#what-it-does) · [In game](#in-game) · [Mods](#mods) · [Compatibility](#compatibility) · [Credits](#credits)
 
+**Community:** [Discord server](https://discord.gg/D8GwDK7H9R) for questions, ideas, bug reports and patch notes
+
 One .NET program reads the offline game's state, decides in C# and plays through clicks and keystrokes inside a dedicated
 Gamescope window. It needs no script engine and no scripts folder.
 
