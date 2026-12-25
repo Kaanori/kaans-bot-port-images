@@ -14,15 +14,15 @@ Gamescope window. It needs no script engine and no scripts folder.
 
 ## State
 
-As of 25 December 2026, 00:50.
+As of 25 December 2026, 12:01.
 
-- A summoner Necromancer started at level 1 with it and is level 30 in Normal. Duriel is dead, and she
-  is in Act 3.
+- A summoner Necromancer started at level 1 with it and has finished Normal and Nightmare. Baal died in
+  Nightmare on 25 December 2026, with her at level 82. She plays the Iron Golem build. Hell is next.
 - A copy of a level 95 Necromancer played Hell for 8 minutes, from the Blood Moor to the Countess, without dying. Longer
   runs and the act bosses of Hell are still to come.
 - The Warlock module exists. Work on it is paused.
 - The other classes have no module yet.
-- The rewrite is not finished. Only its script based predecessor has finished Normal and Nightmare so far.
+- The rewrite is not finished, and Hell has not been played through yet.
 
 ## What it does
 
@@ -34,12 +34,16 @@ As of 25 December 2026, 00:50.
 | A find does not fit, but enough cells lie free apart | The bag is packed closer on the spot, while no enemy is near. Not seen in game yet. |
 | A unique charm may be carried only once in its group | It carries the better one and leaves the other. Not seen in game yet. |
 | Her gear gives a helpful skill of another class | It is cast beside the build's own, once no enemy is near. Not seen in game yet. |
-| Enemies close in on her in a fight | She steps back while her summons hold them. |
+| Enemies close in on her in a fight | She steps back while her summons hold them: on foot, as a teleport would call the army off its fight. |
+| Fire or poison lies on the ground | She steps just out of it and does not go back in while it lasts. Still being tuned. |
+| Her gear gives Teleport | She uses it on the way. |
+| She hangs somewhere | Press **Insert** in the game's window: she drops what she is at and tries again. The third press in a row starts a new game. Not seen in game yet. |
+| The player wants runs to Baal | She does as many as asked for, then goes back to where she played. Being tested. |
 | No quest of Hell is left that can be done | She farms gear, a new game for each trip, where the drops are expected to better it most in the time. Not seen in game yet. |
 | A shaman stands behind his Fallen | He is killed first, or he raises them again. |
 | A Diablo seal stays shut | The place is cleared and the seal clicked again, twice at most. Not seen in game yet. |
 | A cinematic plays | It is skipped. |
-| Someone gives a quest speech | It is skipped. If the quest does not move on, it is heard in full the next time. Not seen in game yet. |
+| Someone gives a quest speech | It is skipped. If the quest does not move on, it is heard in full the next time. |
 | Life falls faster than the potions heal | The game is left through Save and Exit, and the bot tries again. |
 
 Seen in game on 24 December 2026: rubies set into two pieces of armor, and unique boots, rings and a pair of enchanted gloves
@@ -66,7 +70,6 @@ Changed on top of them:
 
 - The backpack holds 13 × 10 cells instead of 10 × 8.
 - The number of skeleton warriors grows with the skill's level.
-- The Necromancer's Teeth seek their targets.
 - The magic find, experience and sunder potions last 2 hours instead of 2 minutes.
 - Carrying many charms has no penalty.
 
@@ -76,7 +79,8 @@ Changed on top of them:
 | | Works with | Notes |
 | --- | --- | --- |
 | Game | Diablo II: Resurrected 3.4.95041 from Steam, offline | Other versions are untested. A game update can stop the bot. |
-| Mod | `ReimaginedKaan5x`, made from Reimagined 3.1.0 | The bot checks the mod's tables at the start and refuses any other mod, plain Reimagined and the game without mods included. |
+| Mod | `ReimaginedKaan5x`, made from Reimagined 3.1.0 | The bot checks the mod's tables at the start and refuses any other mod, plain Reimagined included. |
+| Without mods | Early testing | So far one Necromancer has been played from level 1 through the Den of Evil; nothing beyond that has been tried. |
 | Monster density | Any whole multiple of Reimagined's own | 2× is played. |
 | Class | Necromancer | The Warlock's module is paused. |
 | System | Linux with Proton and Gamescope | Played with Proton-CachyOS 11.0 and Gamescope 3.17.0. The bot does not run on Windows. |
