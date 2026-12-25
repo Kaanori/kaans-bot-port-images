@@ -9,19 +9,19 @@
 One .NET program reads the offline game's state, decides in C# and plays through clicks and keystrokes inside a dedicated
 Gamescope window. It needs no script engine and no scripts folder.
 
-![Level 95 in Hell: the Necromancer and the army fight the Summoner in the Arcane Sanctuary, with quest times on the left and stats, skills and plan on the right](images/summoner.jpg)
+![Level 97 in Hell: the army of skeletons, mages, revived monsters and golems fights on the Arreat Plateau, with quest times on the left and stats, skills and plan on the right](images/arreat-plateau.jpg)
 
 > **Development build · offline single player only.** This page holds the description and the screenshots. The source code and
 > the mod package are not public at the moment.
 
 ## State
 
-As of 25 December 2026, 16:20.
+As of 25 December 2026, 21:10 (bot update 27).
 
 - A summoner Necromancer started at level 1 with it and has finished Normal and Nightmare. Baal died in Nightmare on
   25 December 2026, with her at level 82.
-- She is level 95 in Hell now. Act 1 is done up to Andariel, and in Act 2 the Summoner is dead. The Seven Tombs are next.
-  She has died in Hell a few times on the way.
+- She is level 97 in Hell now. Diablo died there on 25 December 2026 at 20:17, on the third approach. In Act 5 the siege is
+  broken and the captured soldiers are free; she is on the quest for Anya. She has died in Hell a few times on the way.
 - She plays the Iron Golem build with a large army of skeletons, mages and revived monsters.
 - The Warlock module exists. Work on it is paused.
 - The other classes have no module yet.
@@ -31,30 +31,39 @@ As of 25 December 2026, 16:20.
 
 | Situation | Response |
 | --- | --- |
-| Gear, charms, runes or gems lie in the shared stash | Every character uses them. Nothing from the shared pages is sold. |
+| Gear, charms, runes or gems lie in the shared stash | Every character uses them. Runewords, runes, gems and jewels are kept there. Uniques and set items are sold only when a better copy of the same one is owned. |
+| Gold is plenty | She buys Experience and Magic Find potions and always keeps 1 million gold in reserve. |
 | Parts for the Horadric Cube are there | Fills sockets, enchants, upgrades and makes gear when the result is worth its parts. Runes from Pul up and the mod's tokens are never used. |
 | The mod's Gem Bag and Keychain are of use | It buys a Gem Bag when gold is plenty and puts in the gems a recipe worth its parts needs. Keys go into the Keychain, not seen in game yet. |
-| A find does not fit, but enough cells lie free apart | The bag is packed closer on the spot, while no enemy is near. Not seen in game yet. |
+| A find does not fit, but enough cells lie free apart | The bag is packed closer on the spot, while no enemy is near. |
 | A unique charm may be carried only once in its group | It carries the better one and leaves the other. Not seen in game yet. |
 | Her gear gives a helpful skill of another class | It is cast beside the build's own, once no enemy is near. Not seen in game yet. |
 | Enemies close in on her in a fight | She steps back while her summons hold them: on foot, as a teleport would call the army off its fight. |
 | Her army fights | She stays behind it, picks up finds that lie near and free, and raises what is missing. |
 | Many skeletons are missing | One cast raises all of them, and those that stand stay. Works in town and in the field; single ones are still raised one by one in a fight. |
+| Most of the army falls in the middle of a fight | She falls back on foot, raises it again and returns. Seldom seen in game yet. |
+| A new game starts | The revived monsters of the last one are called back in town, the strongest first. |
+| The Iron Golem is missing | She makes him from a tower shield, pavise or aegis, found or bought. Those with bonuses that help him are kept in reserve. |
 | Enemies are immune to her attacks | She stays with her army and supports it. Being tuned. |
 | Summons walk round corners | They use the game's own A* path search. They can still get stuck behind walls; work on that goes on. |
 | A monster casts a nova where it dies | She keeps her distance from it. Being tuned. |
-| Fire or poison lies on the ground | She steps just out of it and does not go back in while it lasts. Still being tuned. |
-| The shared stash is in disorder | Each kind of item goes to its own page, a few seconds at each visit to town. The first big clean-up stopped early in game; a fix is being made. |
+| Fire or poison lies on the ground | She steps just out of it, walks round it and does not go back in while it lasts. Flames left by a meteor count too. Still being tuned. |
+| The shared stash is in disorder | Each kind of item goes to its own page, in one visit to town. What its own full page has no room for lies on another one. |
+| The stash is full | She sells the plain, magic and rare junk in it. Uniques, sets, runewords, runes, gems, jewels and shields are left out of that. |
+| Loose runes lie beside a full stack | Nine of a kind are combined into one three steps higher. |
 | The bag is full and a better find lies there | She drops what was only going to be sold. |
 | A find lies far off | Ordinary finds are left. She turns back only for uniques, set items, runes, gems and the like. |
 | A new version of the bot is ready | It takes over in town while the game keeps running. |
 | Quests are timed | The overlay shows each quest's time against its best one, like a speedrun's splits. |
+| The player wants to see how far she is | The overlay shows the plan, the pace, and how long level 99 will take at that pace. |
+| The player wants her in town | Commands send her to town, let her wait there, or have her clear out the stash. The way to town is seen in game, the others not yet. |
 | Her gear gives Teleport | She uses it on the way. |
 | She hangs somewhere | Press **Insert** in the game's window: she drops what she is at and tries again. The third press in a row starts a new game. Not seen in game yet. |
 | The player wants runs to Baal | She does as many as asked for, then goes back to where she played. Being tested. |
 | No quest of Hell is left that can be done | She farms gear, a new game for each trip, where the drops are expected to better it most in the time. Not seen in game yet. |
 | A shaman stands behind his Fallen | He is killed first, or he raises them again. |
 | A Diablo seal stays shut | The place is cleared and the seal clicked again, twice at most. Not seen in game yet. |
+| Diablo shuts her in a Bone Prison | She breaks a piece of it, with a corpse's blast when one lies near, and runs out through the gap. Not seen in game yet. |
 | A cinematic plays | It is skipped. |
 | Someone gives a quest speech | It is skipped. If the quest does not move on, it is heard in full the next time. |
 | Life falls faster than the potions heal | The game is left through Save and Exit, and the bot tries again. |
@@ -64,9 +73,9 @@ made in the cube for the mercenary.
 
 ## In game
 
-| In Lut Gholein, with the army | Fighting Devourers in the Canyon of the Magi | At the stash, crafting in the cube |
-| --- | --- | --- |
-| [![The Necromancer and the summoned army in Lut Gholein](images/lut-gholein.jpg)](images/lut-gholein.jpg) | [![A Devourer dies between the summons in the Canyon of the Magi](images/canyon-of-the-magi.jpg)](images/canyon-of-the-magi.jpg) | [![The stash and the thirteen by ten inventory with the Horadric Cube](images/stash.jpg)](images/stash.jpg) |
+| In Hell, against the Summoner | In Lut Gholein, with the army | Fighting Devourers in the Canyon of the Magi | At the stash, crafting in the cube |
+| --- | --- | --- | --- |
+| [![Level 95 in Hell: the army fights the Summoner in the Arcane Sanctuary](images/summoner.jpg)](images/summoner.jpg) | [![The Necromancer and the summoned army in Lut Gholein](images/lut-gholein.jpg)](images/lut-gholein.jpg) | [![A Devourer dies between the summons in the Canyon of the Magi](images/canyon-of-the-magi.jpg)](images/canyon-of-the-magi.jpg) | [![The stash and the thirteen by ten inventory with the Horadric Cube](images/stash.jpg)](images/stash.jpg) |
 
 ## Mods
 
@@ -87,6 +96,7 @@ Changed on top of them:
 - One cast can raise the whole rank of skeletons or mages that is missing.
 - The magic find, experience and sunder potions last 2 hours instead of 2 minutes.
 - Carrying many charms has no penalty.
+- The Iron Golem may block, with a base chance of 30 %. Still being tested.
 
 
 ## Compatibility
