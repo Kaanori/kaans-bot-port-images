@@ -4,6 +4,10 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 87 · 26 December 2026
+
+- Ranged enemies: he now takes a few steps aside from arrows, spikes and javelins once they really hurt him, instead of ignoring them (at most every 2.5 seconds, so no more running back and forth).
+
 ## Update 86 · 26 December 2026
 
 - Runes, uniques, sets, gems and charms are fetched in the next lull of a fight, even with enemies further off.
