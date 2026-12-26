@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 75 · 26 December 2026
+
+- The bot now gives every skill slot without a key one of its own (5 to 0, J and K), for all classes. Keys you have set are never changed.
+- The shared stash is put in order in one go. In the test game it took 83 seconds for all five pages, and no item was lost.
+- Items the player marks as keep or sell are handled that way. Not confirmed in game yet.
+- Less waiting: shots that do nothing are given up after 1.5 seconds at most.
+- No more long detours out of side paths.
+
 ## Update 74 · 26 December 2026
 
 - New skill plan for the Warlock's end build: Summon Goatman goes to 25, as one point in it did almost no damage. After Den of Evil in Hell he resets his points and spends them by the new plan.
