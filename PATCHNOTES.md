@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 63 · 26 December 2026
+
+- Warlock: chains are now aimed at the most monsters not yet on one, so they fan out instead of piling up on one spot.
+- Warlock: packs that run at him get chains while they are still coming, he no longer just watches them arrive.
+- Warlock: when a wall blocks most of a pack, he takes a few steps to the side for a clear line.
+- Charms: at most 40 weight in total, now for every class.
+- The game's minimap stays on all the time, and the overlay keeps clear of it.
+
 ## Update 62 · 26 December 2026
 
 - Warlock: a single ordinary monster now gets Miasma Bolts. Abyss and Miasma Chains are kept for groups.
