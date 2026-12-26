@@ -4,6 +4,18 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 62 · 26 December 2026
+
+- Warlock: a single ordinary monster now gets Miasma Bolts. Abyss and Miasma Chains are kept for groups.
+- Warlock: he now consumes his Defiler for packs too, whenever the last one has worn off, for more magic damage.
+- Blade Warp: he clicks again sooner when the game is not ready yet, so he stands around less between two warps.
+- Selling: he puts his gold into the stash before the purse is full, so no more gold ends up on the ground.
+- Miasma Chains first: he covers a whole pack with chains before he casts anything else.
+- Healing and mana potions no longer end up in the stash.
+- Quest weapons: he makes room in the bag before his own weapon comes off for Khalim's Will, and puts it back on if it ever hangs on the cursor.
+- Warlock: at most 20 spare mana potions in the bag, the rest is sold, and mana on gear is worth more.
+- Khalim's Will on the second weapon set: he now switches sets with the swap key, takes it off there and strikes the orb with it.
+
 ## Update 61 · 26 December 2026
 
 - Warlock: Abyss is now cast into the middle of a pack, not just at one enemy.
