@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 65 · 26 December 2026
+
+- Izual hunt: when the bot gets pushed back over the border on the way to a quest boss, it now returns to the boss's area first instead of searching the wrong map.
+- Shoots through windows, bars and across water from the nearest opening instead of walking the long way round.
+- Checks that a doorway is wide enough for the skill being cast, not just for a bolt.
+- Blade Warp no longer gets asked for behind a corner: it takes the furthest spot with a clear line.
+
 ## Update 64 · 26 December 2026
 
 - Warlock: against packs he now throws the full series of up to ten Miasma Chains before switching to Abyss.
