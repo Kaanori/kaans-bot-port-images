@@ -4,6 +4,15 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 85 · 26 December 2026
+
+- Jumps out of a pack when its life falls fast, even while its demons are fighting or a potion just topped it up.
+- Breaks off a spell when its life starts dropping quickly.
+- Teleports aim beside an item or monster under the pointer, so fewer of them go nowhere.
+- Checks for a pack before moving closer for a shot.
+- Warlock: no longer binds super uniques such as the seal bosses, which kept Diablo from appearing.
+- Sorceress in the works: planned through to level 99 with Frozen Orb and Meteor (still in testing).
+
 ## Update 84 · 26 December 2026
 
 - Jumping out of a pack now comes before every small sidestep: no more shuffling out of a fire while a whole pack closes in.
