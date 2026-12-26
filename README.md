@@ -112,9 +112,12 @@ The bot plays one combined package, **`ReimaginedKaan5x`**. It is built from the
 | [Perfect Drops](https://www.nexusmods.com/diablo2resurrected/mods/182) | 1.11 | Items drop with their best rolls. |
 | [Summon Skeleton Warrior and Mages without a Corpse in Town](https://www.nexusmods.com/diablo2resurrected/mods/1152) | 1.0.25 | Skeletons and mages are raised without a corpse. Adapted to Reimagined. |
 
+**Play it without the bot:** [reimagined-kaan5x](https://github.com/Kaanori/reimagined-kaan5x) has an installer and a guide for
+most of this package. The skeletons without a corpse are not part of it, because their author does not allow sharing them.
+
 Changed on top of them:
 
-- The backpack holds 13 × 10 cells instead of 10 × 8.
+- The backpack holds 16 × 16 cells instead of 10 × 8, and each stash page 16 × 16 instead of 16 × 13.
 - The number of skeleton warriors grows with the skill's level.
 - Skeletal mages have no fixed upper limit any more.
 - One cast can raise the whole rank of skeletons or mages that is missing.
