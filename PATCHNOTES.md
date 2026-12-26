@@ -4,6 +4,15 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 88 · 26 December 2026
+
+- Sorceress: casts from where she stands instead of walking up to single enemies.
+- Sorceress: no longer backs away from a few weak enemies while she is healthy; real danger still makes her move.
+- Sorceress: out of mana on Normal, she hits weak enemies with her weapon instead of going back to town.
+- All classes: no attack click while the wrong spell is selected.
+- Warlock: never keeps more than one Trickster and replaces extras with Goatmen; chains now account for Diablo's Bone Prison.
+- The Sorceress run starts over from level 1 with these fixes.
+
 ## Update 87 · 26 December 2026
 
 - Ranged enemies: he now takes a few steps aside from arrows, spikes and javelins once they really hurt him, instead of ignoring them (at most every 2.5 seconds, so no more running back and forth).
