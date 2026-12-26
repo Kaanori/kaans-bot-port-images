@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 78 · 26 December 2026
+
+- Gear is now crafted only once every 5 levels, starting at level 5, instead of being replaced again a few levels later.
+- Orbs, gems and runes are no longer spent on rerolls that barely improve an item.
+- Driven out of the area while fetching a quest item, the bot walks back and carries on instead of leaving the game.
+
 ## Update 77 · 26 December 2026
 
 - With two or fewer healing potions in the belt, the bot now refills it from the backpack during a fight too, as soon as nothing dangerous is close.
