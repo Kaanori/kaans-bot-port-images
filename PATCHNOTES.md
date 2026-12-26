@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 82 · 26 December 2026
+
+- No more clicks while a skill cannot be cast yet: about a third less processing work and shorter pauses in fights.
+- The Warlock uses the wait after a Death Mark to lay a Sigil of Lethargy, which slows the monsters on it.
+- A cast that is already under way is recognised as one: no more long runs of clicks for nothing after it.
+
 ## Update 81 · 26 December 2026
 
 - Stepping out of a dying monster's frost nova no longer leads the bot in among other monsters: with no free spot it keeps attacking.
