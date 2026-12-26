@@ -2,7 +2,7 @@
 
 **A native C# bot for offline Diablo II: Resurrected on Linux, playing the Reimagined mod.**
 
-[State](#state) · [Patch notes](PATCHNOTES.md) · [What it does](#what-it-does) · [In game](#in-game) · [Mods](#mods) · [Compatibility](#compatibility) · [Credits](#credits)
+[State](#state) · [Release](#release) · [Patch notes](PATCHNOTES.md) · [What it does](#what-it-does) · [In game](#in-game) · [Mods](#mods) · [Compatibility](#compatibility) · [Credits](#credits)
 
 **Community:** [Discord server](https://discord.gg/D8GwDK7H9R) for questions, ideas, bug reports and patch notes
 
@@ -27,6 +27,14 @@ As of 26 December 2026 (bot update 68). What each update changed is in the
   and Abyss, and with the demons his items let him summon.
 - The other classes have no module yet.
 - The rewrite is not finished. Doorways and gaps he could shoot through are not always recognised; work on that goes on.
+
+## Release
+
+**A public release is coming.** There is nothing to download yet.
+
+The control center has to be built first: the user interface from which players will run the bot. It is not available at the
+moment. There is no release date yet. News about it will be posted here and on the
+[Discord server](https://discord.gg/D8GwDK7H9R).
 
 ## What it does
 
@@ -57,7 +65,6 @@ As of 26 December 2026 (bot update 68). What each update changed is in the
 | A new version of the bot is ready | It takes over in town while the game keeps running. |
 | Quests are timed | The overlay is a speedrun clock in the manner of LiveSplit: one clock over the whole run, splits for the game's 27 quests, best possible time and the lead over the best run. |
 | The player wants to see how far she is | The overlay shows the plan, the pace, and how long level 99 will take at that pace. |
-| The player wants to see the stash | A control center shows bag, stash, gear and skills with the pictures of the game. It is a separate program, not in this repository. |
 | The player wants her in town | Commands send her to town, let her wait there, or have her clear out the stash. |
 | Her gear gives Teleport | She uses it on the way. |
 | She hangs somewhere | Press **Insert** in the game's window: she drops what she is at and tries again. The third press in a row starts a new game. Not seen in game yet. |
