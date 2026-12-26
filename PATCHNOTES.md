@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 73 · 26 December 2026
+
+- The Warlock's end build stays and fights at bosses while at least two demons stand, instead of teleporting to and fro. No hop away from one boss lands next to another.
+- After a town visit in the middle of the Baal fight, the bot goes back through his own town portal straight into Baal's chamber.
+- Once Baal has left his throne, the bot no longer waits for another wave of monsters.
+- Several quick presses of the nudge key now count as one, so they no longer end the game.
+
 ## Update 72 · 26 December 2026
 
 - The Warlock's end build now carries at most 20 spare mana potions and sells the rest. Before, he bought 64 at once and filled his bag.
