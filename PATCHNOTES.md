@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 71 · 26 December 2026
+
+- New build: from level 75 on the Warlock resets his points once at Akara and goes on as a summoner, with four demons at his side. The gear of his chains is kept.
+- Bind Demon works: it is now held until the demon is bound instead of clicked, so strong enemies can be turned into servants.
+- A build can now reset its points more than once, one reset per difficulty, and a reset on Nightmare is no longer repeated while shopping on Normal.
+- New on the overlay: the bot's cockpit, showing what the bot spends each second on.
+- The game's small map has moved to the right to make room for it.
+
 ## Update 70 · 26 December 2026
 
 - Curses, poison and buffs are now read as they are at the moment, not as everything that was ever on the character: no more hops away from curses that wore off long ago.
