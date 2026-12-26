@@ -4,6 +4,15 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 89 · 26 December 2026
+
+- Bosses, uniques and champions are fought to the end, no more giving up because a fight takes long.
+- New overlay: life bars with names above bosses and special enemies.
+- New overlay: kill counter for the current character, with the total of all characters next to it.
+- The overlay now shows what the character is doing right below it.
+- Town trips for mana no longer make the bot avoid the area: back through the portal instead of walking.
+- Prison of Ice is no longer run a second time after it is done.
+
 ## Update 88 · 26 December 2026
 
 - Sorceress: casts from where she stands instead of walking up to single enemies.
