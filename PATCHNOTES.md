@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 72 · 26 December 2026
+
+- The Warlock's end build now carries at most 20 spare mana potions and sells the rest. Before, he bought 64 at once and filled his bag.
+- No more waiting for mana with potions in the bag: the bot refills his belt from the bag first, instead of standing still for up to 25 seconds.
+- In a fight the belt is now refilled as soon as mana drops below 30%.
+
 ## Update 71 · 26 December 2026
 
 - New build: from level 75 on the Warlock resets his points once at Akara and goes on as a summoner, with four demons at his side. The gear of his chains is kept.
