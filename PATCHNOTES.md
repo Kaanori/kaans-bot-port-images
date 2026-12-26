@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 76 · 26 December 2026
+
+- The Warlock waits out the short cooldown between two Goatmen instead of wasting a second on a cast that brings nothing.
+- He no longer plans Miasma Chains when his skill plan has no points in them.
+- The bot can now handle a 16 x 16 backpack and 16 x 16 stash pages, for the bigger grid we are testing. The run on stream still uses the old size.
+
 ## Update 75 · 26 December 2026
 
 - The bot now gives every skill slot without a key one of its own (5 to 0, J and K), for all classes. Keys you have set are never changed.
