@@ -2,7 +2,7 @@
 
 **A native C# bot for offline Diablo II: Resurrected on Linux, playing the Reimagined mod.**
 
-[State](#state) · [What it does](#what-it-does) · [In game](#in-game) · [Mods](#mods) · [Compatibility](#compatibility) · [Credits](#credits)
+[State](#state) · [Patch notes](PATCHNOTES.md) · [What it does](#what-it-does) · [In game](#in-game) · [Mods](#mods) · [Compatibility](#compatibility) · [Credits](#credits)
 
 **Community:** [Discord server](https://discord.gg/D8GwDK7H9R) for questions, ideas, bug reports and patch notes
 
@@ -16,16 +16,17 @@ Gamescope window. It needs no script engine and no scripts folder.
 
 ## State
 
-As of 25 December 2026, 21:10 (bot update 27).
+As of 26 December 2026 (bot update 61). What each update changed is in the
+[patch notes](PATCHNOTES.md).
 
-- A summoner Necromancer started at level 1 with it and has finished Normal and Nightmare. Baal died in Nightmare on
-  25 December 2026, with her at level 82.
-- She is level 97 in Hell now. Diablo died there on 25 December 2026 at 20:17, on the third approach. In Act 5 the siege is
-  broken and the captured soldiers are free; she is on the quest for Anya. She has died in Hell a few times on the way.
-- She plays the Iron Golem build with a large army of skeletons, mages and revived monsters.
-- The Warlock module exists. Work on it is paused.
+- A summoner Necromancer started at level 1 with it and has finished Normal, Nightmare and Hell. Baal died in Hell on
+  25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
+- A Warlock is being played now. He started at level 1 on 25 December 2026 at 22:11 and finished Normal at 04:51 the next
+  morning. He is level 66 in Act 3 of Nightmare.
+- She plays the Iron Golem build with a large army of skeletons, mages and revived monsters. He fights with Miasma Chains
+  and Abyss, and with the demons his items let him summon.
 - The other classes have no module yet.
-- The rewrite is not finished, and Hell has not been played through yet.
+- The rewrite is not finished. Doorways and gaps he could shoot through are not always recognised; work on that goes on.
 
 ## What it does
 
@@ -54,9 +55,9 @@ As of 25 December 2026, 21:10 (bot update 27).
 | The bag is full and a better find lies there | She drops what was only going to be sold. |
 | A find lies far off | Ordinary finds are left. She turns back only for uniques, set items, runes, gems and the like. |
 | A new version of the bot is ready | It takes over in town while the game keeps running. |
-| Quests are timed | The overlay shows each quest's time against its best one, like a speedrun's splits. |
+| Quests are timed | The overlay is a speedrun clock in the manner of LiveSplit: one clock over the whole run, splits for the game's 27 quests, best possible time and the lead over the best run. |
 | The player wants to see how far she is | The overlay shows the plan, the pace, and how long level 99 will take at that pace. |
-| The player wants her in town | Commands send her to town, let her wait there, or have her clear out the stash. The way to town is seen in game, the others not yet. |
+| The player wants her in town | Commands send her to town, let her wait there, or have her clear out the stash. |
 | Her gear gives Teleport | She uses it on the way. |
 | She hangs somewhere | Press **Insert** in the game's window: she drops what she is at and tries again. The third press in a row starts a new game. Not seen in game yet. |
 | The player wants runs to Baal | She does as many as asked for, then goes back to where she played. Being tested. |
@@ -64,6 +65,14 @@ As of 25 December 2026, 21:10 (bot update 27).
 | A shaman stands behind his Fallen | He is killed first, or he raises them again. |
 | A Diablo seal stays shut | The place is cleared and the seal clicked again, twice at most. Not seen in game yet. |
 | Diablo shuts her in a Bone Prison | She breaks a piece of it, with a corpse's blast when one lies near, and runs out through the gap. Not seen in game yet. |
+| The Warlock meets a pack | He throws up to ten Miasma Chains in a row, each at another spot, at the enemies in the back or the ground behind them. |
+| The front row stops his chains | With plenty of life and mana he hops into the pack, lays chains far behind it and hops back out. |
+| Several enemies stand together | Abyss goes where the most of them stand. New in update 61, still being measured. |
+| The Warlock's items grant demons | He keeps as many as the game allows and calls them again when one falls. |
+| The Warlock's mana runs low | He falls back, refills his belt from the bag, or goes to town in time. Under half mana he travels on foot. |
+| Enemies he can reach are in the picture | The Warlock fights first and picks up later. |
+| Several characters use the shared stash | The bots write down who put what in there. Nobody sells or uses up another one's gear. |
+| The player wants the stash emptied | A one-time order sells all stored gear below the character's level. |
 | A cinematic plays | It is skipped. |
 | Someone gives a quest speech | It is skipped. If the quest does not move on, it is heard in full the next time. |
 | Life falls faster than the potions heal | The game is left through Save and Exit, and the bot tries again. |
@@ -72,6 +81,10 @@ Seen in game on 24 December 2026: rubies set into two pieces of armor, and uniqu
 made in the cube for the mercenary.
 
 ## In game
+
+[![The Warlock in the Flayer Jungle in Nightmare: his Miasma Chains run through a pack of Flayers](images/warlock-chains.jpg)](images/warlock-chains.jpg)
+
+*The Warlock at level 65 in Nightmare: his Miasma Chains run through a pack of Flayers.*
 
 | In Hell, against the Summoner | In Lut Gholein, with the army | Fighting Devourers in the Canyon of the Magi | At the stash, crafting in the cube |
 | --- | --- | --- | --- |
@@ -107,7 +120,7 @@ Changed on top of them:
 | Mod | `ReimaginedKaan5x`, made from Reimagined 3.1.0 | The bot checks the mod's tables at the start and refuses any other mod, plain Reimagined included. |
 | Without mods | Early testing | So far one Necromancer has been played from level 1 through the Den of Evil; nothing beyond that has been tried. |
 | Monster density | Any whole multiple of Reimagined's own | 2× is played. |
-| Class | Necromancer | The Warlock's module is paused. |
+| Class | Necromancer, Warlock | The Necromancer has played through all three difficulties. The Warlock is in Nightmare. |
 | System | Linux with Proton and Gamescope | Played with Proton-CachyOS 11.0 and Gamescope 3.17.0. The bot does not run on Windows. |
 | Screen | 3840 × 2160 at 60 Hz | Other sizes are untested. |
 | Online play | No | Offline single player only. |

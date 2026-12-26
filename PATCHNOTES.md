@@ -1,0 +1,333 @@
+# Patch notes
+
+[Back to Kaan's Bot Port](README.md)
+
+Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
+
+## Update 61 · 26 December 2026
+
+- Warlock: Abyss is now cast into the middle of a pack, not just at one enemy.
+- New skill points go into Enhanced Entropy first.
+- That makes the poison clouds at the ends of the chains wider.
+
+## Update 60 · 26 December 2026
+
+- New one-time order: sell all stash gear below our level.
+- The stash gets room for new loot again.
+- The Warlock summons his demons again: one always gets a skill key.
+
+## Update 59 · 26 December 2026
+
+- Act 2 palace: after the Tainted Sun the bot now talks to Drognan and Jerhyn first, unless it sees the gate open.
+- Before, it could get stuck at the closed palace gate and had to start a new game.
+
+## Update 58 · 26 December 2026
+
+- Faster potion shopping: the quick way to buy potions now also works when rejuvenation potions are missing from the belt. Before, 38 mana potions were bought one by one, which took 21 seconds.
+
+## Update 57 · 26 December 2026
+
+- Fixed: the bot could freeze next to a wall when its path led through a door and back along the other side. In the Jail the Warlock stood still for 80 seconds. It now walks around the wall.
+
+## Update 56 · 26 December 2026
+
+- Follow-up to update 55: the Warlock now only skips a far group he really could not get to. Before, he sometimes skipped a spot although the monster was simply gone.
+
+## Update 55 · 26 December 2026
+
+- Fixed: on the way to Anya the Warlock kept running back and forth to monsters he could not get to, and got stuck. He now leaves such a group alone for a while and keeps moving toward the quest.
+
+## Update 54 · 26 December 2026
+
+- Inside a pack the Warlock now lays his chains first instead of mixing in other spells, so he is back out sooner.
+
+## Update 53 · 26 December 2026
+
+- Under the hood: the bot now counts how many monsters each single Miasma Chain hits, so the next chain improvements are based on real numbers.
+
+## Update 52 · 26 December 2026
+
+- Warlock: when the front row of a pack stops his Miasma Chains, he now hops into the pack, lays four chains far behind it and hops back out, so they stretch over all of them.
+- He only does it with high life and mana, and never into real danger or next to bosses.
+
+## Update 51 · 26 December 2026
+
+- Fixed: the speedrun clock tripped over itself when a new version took over, so Diablo had to restart. From now on the bot keeps playing in the same game again.
+- New versions can now also take over when he leaves town on foot or by waypoint.
+
+## Update 50 · 26 December 2026
+
+- Warlock: he now throws his Miasma Chains as far as it takes to get behind the last row of a pack, up to the edge of the screen.
+- He only jumps or steps back when there is real danger, and no longer jumps forward again right after a retreat.
+- The speedrun clock got the rest of LiveSplit: its colours, a graph of the lead, possible time save, current pace, total playtime and attempts.
+
+## Update 49 · 26 December 2026
+
+- Warlock: against groups of three or more he now throws up to ten Miasma Chains in a row before he runs or steps back.
+- Each chain aims at a different spot, and enemies not yet hit by a chain come first.
+- The quest times now work like a LiveSplit speedrun clock: one clock over the whole run, splits for the game's 27 quests with their steps, sum of best and best possible time.
+- Loading screens no longer count.
+
+## Update 48 · 26 December 2026
+
+- The bot no longer gets stuck at trees: he only clicks things in his way that can really be opened or broken.
+- If a click does nothing, he tries other directions and then hops out.
+- If he still stands in one place for 15 seconds, he frees himself with a town portal.
+
+## Update 47 · 26 December 2026
+
+- The Warlock's chains get stuck on door frames and corners less often.
+- He now throws chains at groups of weaker monsters too, instead of single bolts.
+- With plenty of life left he lays four chains first and only then steps back.
+- The big timer on the left keeps running during side tasks such as collecting waypoints.
+- If only the bot fails, Diablo stays open and the bot carries on in the same game.
+
+## Update 46 · 26 December 2026
+
+- The Warlock throws his chains closer together and aims for the enemies at the back, or the ground behind them.
+- With room for only one demon, he now picks the Defiler.
+- Items that grant demons are no longer rated too highly.
+- After a trip to town he goes back through his town portal instead of walking the whole way again.
+- The quest times on the left no longer stand still between two quests.
+- Fixed a crash when the last enemy died just before a sigil was cast.
+
+## Update 45 · 26 December 2026
+
+- The Warlock now uses the demons his items give him: he keeps as many as the game allows, at any level.
+- He summons them in town before he sets out, and again in a fight when one falls.
+- He always keeps enough mana for his chains.
+- His sigil now slows whole packs, not only champions and bosses.
+
+## Update 44 · 26 December 2026
+
+- The whole overlay is 25% larger: cards, writing and markers.
+- The Warlock walks more on his way instead of drinking mana potions to pay for warps.
+- His warps wait for the skill to be ready, so fewer clicks are lost.
+
+## Update 43 · 26 December 2026
+
+- The Warlock fights first and warps later: he no longer warps past monsters he can see and reach.
+- A fight under way is no longer dropped just because he has the mana to warp on.
+
+## Update 42 · 26 December 2026
+
+- The Warlock no longer warps into closed doors and walls: he walks up and opens the door first.
+- He saves his mana for the fight: under half mana he travels on foot.
+- After warps that fail he walks for a while instead of trying the same spot again.
+- Quicker decisions in big fights: what lies on the ground is read once, not once for every monster.
+
+## Update 41 · 26 December 2026
+
+- The bot now knows the level its runes demand of a runeword: no more trying on a helm in town that it cannot wear yet.
+- Faster target checks in fights with many shamans.
+- The Warlock now also throws his chains at open ground when that catches several monsters at once.
+
+## Update 40 · 25 December 2026
+
+- Warlock aims his Miasma Chains at the enemies in the back first, so the chains run through the whole pack and cross each other.
+- Against groups he throws four chains, runs to one side, throws four more and runs to the other side, dragging the chains over the enemies.
+- Chains are only thrown where the path is clear.
+
+## Update 39 · 25 December 2026
+
+- Cairn Stones: the bot now opens the key, reads the order of the stones and clicks them in that order instead of trying them all in turn.
+
+## Update 38 · 25 December 2026
+
+- Updates can now go live on every town visit, even on a quick selling trip.
+- The new bot version takes over the open town portal, so it goes straight back to where it left off instead of walking the whole way again.
+
+## Update 37 · 25 December 2026
+
+- Warlock throws Miasma Chains at up to ten targets: one for each enemy first, then overlapping for more damage.
+- With more than one enemy in range, chains now come before Miasma Bolt.
+
+## Update 36 · 25 December 2026
+
+- Pathfinding to roaming bosses like Blood Raven: the bot now follows the boss instead of walking to where it was first seen.
+- On foot it no longer takes huge detours around every monster on the way. In a map replay the walk to Blood Raven dropped from about 185 steps to about 75.
+
+## Update 35 · 25 December 2026
+
+- Warlock: goes for every enemy it can reach in the picture, not only those close by. No more walking past a lone zombie at the edge of the screen.
+- Warlock: takes the nearest group first, so he does not wake up everything at once.
+- Warlock: loot waits by the same distance, it is picked up once the enemies in the picture are dealt with.
+
+## Update 34 · 25 December 2026
+
+- Warlock: fights first and loots later. While enemies it can fight are near, items stay on the ground, only quest items and urgently needed potions right beside him are taken.
+- Warlock: falls back earlier when mana runs low and the belt has no mana potion left, refills the belt from the bag, then fights on.
+- Warlock: with no mana potions left at all he goes to town in time, the healer fills his mana for free.
+
+## Update 33 · 25 December 2026
+
+- Selling is quick again: the bot no longer works out its best possible outfit from scratch before every single item it sells.
+- What it keeps and what it sells follows the same rules as before, it just decides much faster.
+
+## Update 32 · 25 December 2026
+
+- Mana potions: a belt full of healing potions now makes room when mana potions are waiting in the bag, so a new Warlock can drink them.
+- Shared stash: the bots now write down which character put what in there. Nobody sells or uses up another one's gear, borrowing it to wear is fine.
+- Runes, gems and other stacks stay common property, and everything that was already there counts as NecroKaan's.
+
+## Update 31 · 25 December 2026
+
+- Shared stash: a new character below level 90 only sells from the shared tabs what he put there himself.
+- Warlock: at level 1 his gear is weighed for Miasma Bolt, the spell he starts with.
+
+## Update 30 · 25 December 2026
+
+- Warlock: his main attacks now get their skill points first.
+- Warlock: Sigil Death is cast only when it is about to kill.
+- Warlock: gear is weighed by what helps his own spells, with resistances first.
+- Shared stash: items with skills for another played class are no longer sold as junk.
+- A gambler who cannot be found is looked for only once per game.
+
+## Update 29 · 25 December 2026
+
+- Fixed a stop in Hell Act 5: she no longer looks for the Halls of Pain waypoint when Nihlathak is skipped.
+- Next up: the Worldstone Keep and Baal in Hell.
+
+## Update 28 · 25 December 2026
+
+- Overlay: the experience pace no longer starts from zero after a bot restart, so the time to level 99 stays realistic.
+- Summons: she raises skeletons and mages where there is room for them, not right beside a wall, and picks another spot after a failed try.
+- Stash: with her own tab full, she makes room there for the Horadric Cube instead of carrying it around.
+- Act 5: once Anya is free, she gambles with her right away instead of looking for Nihlathak, who is gone by then.
+
+## Update 27 · 25 December 2026
+
+- Overlay: the experience line now shows how long it takes to reach level 99 at the current pace.
+
+## Update 26 · 25 December 2026
+
+- Diablo's Bone Prison: when it shuts her in, she now breaks a wall and runs out through the gap instead of running against it.
+- While she is shut in she no longer wastes time on dodges that cannot work.
+
+## Update 25 · 25 December 2026
+
+- Iron Golem: with no spare shield left, she now goes out of her way for a new one, not only once he has fallen.
+
+## Update 24 · 25 December 2026
+
+- Stash: she now finishes sorting it in one visit instead of a few seconds at a time.
+- New commands for the player: send her to town, let her wait there, or have her clear out the stash.
+- Overlay: new line with difficulty and mob density.
+
+## Update 23 · 25 December 2026
+
+- Iron Golem: he is now allowed to block hits, with a base chance of 30 % (mod table change, still being tested).
+
+## Update 22 · 25 December 2026
+
+- Lost army: when most of her army is gone in the middle of a fight, she falls back, raises it again and then returns to the fight.
+- She refills her army faster while fighting: up to 3 missing summons before each attack instead of 1.
+- Iron Golem: she collects shields with bonuses that really help him (less physical damage, resistances, defense). 4 in the stash, 1 with her.
+- Duplicate rings and amulets: only the better one stays.
+
+## Update 21 · 25 December 2026
+
+- Ground fire: she now treats the flames a meteor leaves behind as real fire, walks around fire instead of straight through it, and no longer steps back into it to reach her army.
+- Duplicates: of two identical unique or set items, only the better one stays in the stash.
+- Unidentified items in the stash go to Cain first, before she decides whether to sell them.
+- Charms, rings and amulets with skills for her build are no longer sold.
+
+## Update 20 · 25 December 2026
+
+- Iron Golem: when he is missing, she now takes any Tower Shield, Pavise or Aegis she finds, or buys one in town. A spare shield stays in the stash.
+- Horadric Cube: fixed getting stuck while combining jewels.
+- Runes: loose runes next to a full stack are now combined, 9 of a kind make one that is three steps higher.
+
+## Update 19 · 25 December 2026
+
+- Revives survive a new game: the bot remembers which monsters she had revived and calls them back in town, strongest first.
+- Faster stash cleanup: it runs before the shopping round, and she may lay things down beside the stash for more room. She keeps a list and picks everything up again.
+- Better protection: anything with skills for her own class is never treated as stash junk.
+- Craft messages now say what was replaced and what got better.
+- Act 2: she talks to Drognan and Jerhyn first, so a closed palace gate no longer stops her.
+
+## Update 18 · 25 December 2026
+
+- Stash cleanup: the stash was 100% full, so she now sells the useless plain, magic and rare junk, one bag at a time.
+- Safe from the cleanup: uniques, sets, runewords, runes, gems, jewels, shields and the best charms of each kind.
+- Order: the stash gets sorted afterwards, so every kind of item has its own page.
+
+## Update 17 · 25 December 2026
+
+- Summons: up to 8 of them now gang up on one enemy before the rest pick another target (was 5).
+- Town portal: fixed standing around for 10 seconds when a portal was opened right on the border of two areas.
+- Travel: takes the waypoint right away when it is closer to the goal, instead of going back through an old portal first.
+- Loot: uniques and set items are no longer sold, unless a better copy of the same item is owned.
+- Shopping: buys Experience and Magic Find potions from Akara and always keeps 1 million gold in reserve.
+- Quests: no more pointless clicking on the Gidbinn altar once it is already open.
+
+## Update 16 · 25 December 2026
+
+- Selling: magic and rare pieces worse than what she wears no longer stay in the bag.
+- After a selling trip the change to a new bot version waits until she is back through her portal.
+- Overlay: the live chat is shown on the lower left.
+
+## Update 15 · 25 December 2026
+
+- Doors: closed doors are recognised in their full width, and she no longer shoots at enemies behind them.
+- On the way to a door she no longer stops to pick things up.
+- Summons are meant to open doors themselves.
+
+## Update 14 · 25 December 2026
+
+- After 1.5 seconds without a shot she looks for a better place, and she may stand in the middle of her army.
+- Summons no longer block each other and find longer ways. When the army is stuck, she walks ahead once.
+- Summons attack up to 65 subtiles away and are called back from 70 on.
+- Weak revived monsters are replaced by much stronger ones met on the way.
+- Her own town portal is recognised up to 30 subtiles away.
+- Sorting the stash no longer stops at potions of the same kind, and surplus gems go into the Gem Bag.
+
+## Updates 8 to 13 · 25 December 2026
+
+There are no separate notes for these numbers; update 13 held all of this.
+
+- Enemies under the ground are no longer attacked, and any target that nothing works on is left after about 5 seconds.
+- One cast raises the whole missing rank of skeletons or mages, first in town, then in the field too.
+- She fights on beside her army at enemies that are immune to her attacks.
+- She keeps a quarter less distance behind her army.
+- The stash is sorted, each kind of item on its own page.
+- Plain gear is sold again.
+- The Horadric Cube is clicked again when the game took no notice.
+- Overlay: time, best time and distance for each difficulty.
+
+## Update 7 · 25 December 2026
+
+- Resistances come first when she chooses her gear.
+- She stays behind her army while it fights.
+
+## Update 6 · 25 December 2026
+
+- She is more careful with corpses of beetles that send out lightning when they die.
+- With a full bag she drops what is worth least to pick up something better.
+- Changing to a new bot version also works right after an escape.
+
+## Update 5 · 25 December 2026
+
+- She steps back towards her army instead of away from it, and waits for it on the way.
+- Up to 9 revived monsters at once instead of 5.
+
+## Update 4 · 25 December 2026
+
+- She no longer runs ahead of her army to reach a shaman.
+- No extra trips to town for ordinary finds.
+- The bot starts to keep a list of every item she owns and where it lies.
+
+## Update 3 · 25 December 2026
+
+- In a fight she does not open a door without her army.
+
+## Update 2 · 25 December 2026
+
+- Before a door or the border of an area she waits for her army when enemies stand behind it.
+- Helpful gear is protected from being sold.
+- No walking back for ordinary finds.
+- A new bot version can take over without ending the game.
+
+## Update 1 · 25 December 2026
+
+- The limit on the number of skeletal mages is gone.
