@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 77 · 26 December 2026
+
+- With two or fewer healing potions in the belt, the bot now refills it from the backpack during a fight too, as soon as nothing dangerous is close.
+- Charms you may only carry one of are moved one at a time, so sorting the stash no longer stops halfway.
+- The run on stream now uses the bigger 16 x 16 backpack and 16 x 16 stash pages.
+
 ## Update 76 · 26 December 2026
 
 - The Warlock waits out the short cooldown between two Goatmen instead of wasting a second on a cast that brings nothing.
