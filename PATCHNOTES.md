@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 90 · 27 December 2026
+
+- Sorceress: attacks every enemy she can see on screen, from further away.
+- Sorceress: clears the enemies in front of a Fallen Shaman, then kills him as soon as the shot is free.
+- Sorceress: out of mana on Normal, she stands and hits with her weapon as long as she can win that fight.
+- All ranged classes without Teleport: life loss inside a pack is now measured correctly, so no more running from small scratches.
+
 ## Update 89 · 26 December 2026
 
 - Bosses, uniques and champions are fought to the end, no more giving up because a fight takes long.
