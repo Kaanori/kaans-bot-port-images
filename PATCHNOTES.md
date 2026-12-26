@@ -4,6 +4,16 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 86 · 26 December 2026
+
+- Runes, uniques, sets, gems and charms are fetched in the next lull of a fight, even with enemies further off.
+- Bone Prison pieces are only attacked when they really hold him; otherwise he goes for Diablo.
+- Diablo fight: keeps more distance when he backs off, and returns to the seals if he ends up in the next area.
+- If a seal boss gets bound by accident, a new game starts right away.
+- Warlock (summoner build): no longer teleports into groups; goes round them or fights from range.
+- Warlock: may bind super uniques again, except in the Chaos Sanctuary; Hephasto, the High Council and the Countess only once their quests are done.
+- Sorceress (in the works): Charged Bolt is cast from closer up in the first levels, so mana lasts longer.
+
 ## Update 85 · 26 December 2026
 
 - Jumps out of a pack when its life falls fast, even while its demons are fighting or a potion just topped it up.
