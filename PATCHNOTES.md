@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 80 · 26 December 2026
+
+- After jumping out of a pack the bot now fights it from where it landed, instead of jumping back in and out without attacking.
+- The Horadric Cube, the tomes and quest items stay in the character's own stash: no more half a minute lost trying to put the cube on a shared page.
+
 ## Update 79 · 26 December 2026
 
 - The Warlock casts Death Mark more often: clicks follow each other faster.
