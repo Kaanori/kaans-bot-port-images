@@ -4,6 +4,17 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 83 · 26 December 2026
+
+- No more running straight back into the danger it just escaped from.
+- One safe spot away from fire, lightning, heavy shots and packs together, instead of hopping from one danger into the next.
+- Goes to town in time when healing potions run low.
+- The overlay shows the bot's plan: what it is doing and why, for example a shopping trip to an easier difficulty.
+- Shopping trips to an easier difficulty survive a bot update.
+- Faster item pick-up and fewer teleports that go nowhere.
+- No more waiting on the spot after a Death Mark.
+- New class in the works: Sorceress, built up to level 50 and still in testing.
+
 ## Update 82 · 26 December 2026
 
 - No more clicks while a skill cannot be cast yet: about a third less processing work and shorter pauses in fights.
