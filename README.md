@@ -22,7 +22,7 @@ As of 26 December 2026 (bot update 68). What each update changed is in the
 - A summoner Necromancer started at level 1 with it and has finished Normal, Nightmare and Hell. Baal died in Hell on
   25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
 - A Warlock is being played now. He started at level 1 on 25 December 2026 at 22:11 and finished Normal at 04:51 the next
-  morning. He has beaten Mephisto and is level 71 in Act 4 of Nightmare.
+  morning. He has beaten Diablo in Nightmare and is level 76 in Act 5 of Nightmare.
 - She plays the Iron Golem build with a large army of skeletons, mages and revived monsters. He fights with Miasma Chains
   and Abyss, and with the demons his items let him summon.
 - The other classes have no module yet.
@@ -57,6 +57,7 @@ As of 26 December 2026 (bot update 68). What each update changed is in the
 | A new version of the bot is ready | It takes over in town while the game keeps running. |
 | Quests are timed | The overlay is a speedrun clock in the manner of LiveSplit: one clock over the whole run, splits for the game's 27 quests, best possible time and the lead over the best run. |
 | The player wants to see how far she is | The overlay shows the plan, the pace, and how long level 99 will take at that pace. |
+| The player wants to see the stash | A control center shows bag, stash, gear and skills with the pictures of the game. It is a separate program, not in this repository. |
 | The player wants her in town | Commands send her to town, let her wait there, or have her clear out the stash. |
 | Her gear gives Teleport | She uses it on the way. |
 | She hangs somewhere | Press **Insert** in the game's window: she drops what she is at and tries again. The third press in a row starts a new game. Not seen in game yet. |
@@ -66,6 +67,9 @@ As of 26 December 2026 (bot update 68). What each update changed is in the
 | A Diablo seal stays shut | The place is cleared and the seal clicked again, twice at most. Not seen in game yet. |
 | Diablo shuts her in a Bone Prison | She breaks a piece of it, with a corpse's blast when one lies near, and runs out through the gap. Not seen in game yet. |
 | The Warlock meets a pack | He throws up to ten Miasma Chains in a row, each at another spot, at the enemies in the back or the ground behind them. |
+| Every enemy near the Warlock has chains on it | At most two chains go over the same enemy, and those without one come first. New in update 68, still being measured. |
+| A pack comes through a doorway | The Warlock lays chains through it and to both sides. New in update 66, still being corrected. |
+| His chains lie between the enemies and the Warlock | He takes a few steps back on foot, so that they have to walk over them. |
 | The front row stops his chains | With plenty of life and mana he hops into the pack, lays chains far behind it and hops back out. |
 | Several enemies stand together | Abyss goes where the most of them stand. New in update 61, still being measured. |
 | The Warlock's items grant demons | He keeps as many as the game allows and calls them again when one falls. |
