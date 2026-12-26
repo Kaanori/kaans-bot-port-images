@@ -6,7 +6,7 @@ Every update of the bot, the newest first. The dates are those on which the note
 
 ## Update 79 · 26 December 2026
 
-- The Warlock casts Death Mark far more often: clicks follow each other faster.
+- The Warlock casts Death Mark more often: clicks follow each other faster.
 - Death Mark and Miasma Chains no longer wait for a line free of other monsters.
 - Sigils are cast at the monster itself and no longer fall short, and a second Sigil of Death can go down elsewhere sooner.
 - Spells aimed at ground outside the picture land as far out as the screen allows.
