@@ -4,6 +4,15 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 79 · 26 December 2026
+
+- The Warlock casts Death Mark far more often: clicks follow each other faster.
+- Death Mark and Miasma Chains no longer wait for a line free of other monsters.
+- Sigils are cast at the monster itself and no longer fall short, and a second Sigil of Death can go down elsewhere sooner.
+- Spells aimed at ground outside the picture land as far out as the screen allows.
+- The life guard checks for danger faster, and sorting the big backpack takes less than half the time.
+- Pushed about in a crowd, the bot gives up a run that gets it no closer, and a refused jump is no longer tried again on the same spot.
+
 ## Update 78 · 26 December 2026
 
 - Gear is now crafted only once every 5 levels, starting at level 5, instead of being replaced again a few levels later.
