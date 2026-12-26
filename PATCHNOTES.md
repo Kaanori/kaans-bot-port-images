@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 66 · 26 December 2026
+
+- Warlock: lays 5 to 9 chains through a doorway and on both sides of it when a crowd is coming from behind the wall.
+- Warlock: takes a few steps back on foot so his chains lie between him and the monsters.
+
 ## Update 65 · 26 December 2026
 
 - Izual hunt: when the bot gets pushed back over the border on the way to a quest boss, it now returns to the boss's area first instead of searching the wrong map.
