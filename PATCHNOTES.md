@@ -4,6 +4,15 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 74 · 26 December 2026
+
+- New skill plan for the Warlock's end build: Summon Goatman goes to 25, as one point in it did almost no damage. After Den of Evil in Hell he resets his points and spends them by the new plan.
+- The bot now changes from one build to the next by itself, for this Warlock and every new one.
+- Miasma Chains are laid at bosses and all round them, and in gaps while he fights a pack that wants through. Not seen in game yet.
+- He leaves a monster alone when his demons cannot reach it.
+- Overlay: the small map sits right beside the bot's display.
+- His demons, gear choice and curses now follow what the skills really do.
+
 ## Update 73 · 26 December 2026
 
 - The Warlock's end build stays and fights at bosses while at least two demons stand, instead of teleporting to and fro. No hop away from one boss lands next to another.
