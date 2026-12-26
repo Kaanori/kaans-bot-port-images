@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 81 · 26 December 2026
+
+- Stepping out of a dying monster's frost nova no longer leads the bot in among other monsters: with no free spot it keeps attacking.
+- Up to 0.08 seconds less waiting before a teleport or blade warp, flights out of danger included.
+- The bot cockpit counts the time for keys and clicks under "Keys and clicks", no longer under "Working".
+
 ## Update 80 · 26 December 2026
 
 - After jumping out of a pack the bot now fights it from where it landed, instead of jumping back in and out without attacking.
