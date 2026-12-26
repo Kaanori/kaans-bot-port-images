@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 69 · 26 December 2026
+
+- Warlock: chains for monsters behind a door are laid only at real doorways, and only when they are about to come through.
+- Warlock: no longer throws chains at nothing next to wall ends in the open.
+
 ## Update 68 · 26 December 2026
 
 - Warlock: at most two chains over the same monster for now, monsters without a chain come first.
