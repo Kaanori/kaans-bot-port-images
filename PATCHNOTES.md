@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 67 · 26 December 2026
+
+- Warlock: stops hopping into packs for 30 seconds after being driven out before his chains are down.
+- Warlock: no longer lands in fire or where too many monsters close in at once.
+- Warlock: lays his chains before summoning another demon while one is still standing.
+- Potions: buys in bulk even with stronger potions in the belt.
+- Immune monsters: gives up sooner when the mercenary is not fighting them.
+
 ## Update 66 · 26 December 2026
 
 - Warlock: lays 5 to 9 chains through a doorway and on both sides of it when a crowd is coming from behind the wall.

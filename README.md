@@ -16,7 +16,7 @@ Gamescope window. It needs no script engine and no scripts folder.
 
 ## State
 
-As of 26 December 2026 (bot update 66). What each update changed is in the
+As of 26 December 2026 (bot update 67). What each update changed is in the
 [patch notes](PATCHNOTES.md).
 
 - A summoner Necromancer started at level 1 with it and has finished Normal, Nightmare and Hell. Baal died in Hell on
