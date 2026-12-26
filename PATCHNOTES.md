@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 84 · 26 December 2026
+
+- Jumping out of a pack now comes before every small sidestep: no more shuffling out of a fire while a whole pack closes in.
+- Also jumps out when its life is dropping fast with several monsters close by.
+- Breaks off a series of attacks when a pack closes in.
+- Sorceress in the works: Meteor from level 51, built up to level 75 (still in testing).
+
 ## Update 83 · 26 December 2026
 
 - No more running straight back into the danger it just escaped from.
