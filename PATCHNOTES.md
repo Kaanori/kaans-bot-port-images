@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 68 · 26 December 2026
+
+- Warlock: at most two chains over the same monster for now, monsters without a chain come first.
+- Warlock: now measures how much life monsters lose under one, two or more chains, to tune this further.
+
 ## Update 67 · 26 December 2026
 
 - Warlock: stops hopping into packs for 30 seconds after being driven out before his chains are down.
