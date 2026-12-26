@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 70 · 26 December 2026
+
+- Curses, poison and buffs are now read as they are at the moment, not as everything that was ever on the character: no more hops away from curses that wore off long ago.
+- Potions, shrines and buffs are renewed once they run out.
+- Out of mana with nobody near, the Warlock picks up a mana potion lying about or goes to the healer, instead of standing around for up to 25 seconds.
+
 ## Update 69 · 26 December 2026
 
 - Warlock: chains for monsters behind a door are laid only at real doorways, and only when they are about to come through.

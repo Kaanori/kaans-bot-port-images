@@ -16,13 +16,13 @@ Gamescope window. It needs no script engine and no scripts folder.
 
 ## State
 
-As of 26 December 2026 (bot update 69). What each update changed is in the
+As of 26 December 2026 (bot update 70). What each update changed is in the
 [patch notes](PATCHNOTES.md).
 
 - A summoner Necromancer started at level 1 with it and has finished Normal, Nightmare and Hell. Baal died in Hell on
   25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
 - A Warlock is being played now. He started at level 1 on 25 December 2026 at 22:11 and finished Normal at 04:51 the next
-  morning. He has beaten Diablo in Nightmare and is level 77 in Act 5 of Nightmare.
+  morning. He has beaten Diablo in Nightmare and is level 78 in Act 5 of Nightmare.
 - She plays the Iron Golem build with a large army of skeletons, mages and revived monsters. He fights with Miasma Chains
   and Abyss, and with the demons his items let him summon.
 - The other classes have no module yet.
