@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 64 · 26 December 2026
+
+- Warlock: against packs he now throws the full series of up to ten Miasma Chains before switching to Abyss.
+- Warlock: he chains everyone in reach before walking off to a distant target.
+- Warlock: in a pack he keeps chaining instead of waiting for a dying monster to drop.
+
 ## Update 63 · 26 December 2026
 
 - Warlock: chains are now aimed at the most monsters not yet on one, so they fan out instead of piling up on one spot.
