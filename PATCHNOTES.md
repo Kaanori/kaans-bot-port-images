@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 119 · 27 December 2026
+
+- On the way through the Blood Moor in Hell, the Sorceress focuses on enemies blocking her route and immediate threats. She still clears the Den of Evil.
+- Against cold-resistant foes, the Sorceress can aim Meteor ahead of an approaching target and avoids swinging her staff while waiting for the spell.
+- Experience earned on a failed journey no longer boosts the rating of a farming area she never reached.
+- The bot remembers a nearby experience shrine during danger and checks again when safe. Retries are limited.
+- The run log records why an item was picked up and why it went into storage, separately from its current evaluation.
+
 ## Update 118 · 27 December 2026
 
 - The Sorceress checks where enemies are heading and where missiles will cross her escape route. She prefers a clear path out of the crowd with room to move again.
