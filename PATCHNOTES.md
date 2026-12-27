@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 98 · 27 December 2026
+
+- Less computing in fights: counting her potions no longer re-rates the 2,500 items in the stash every time.
+- Those two potion checks used about a quarter of all computing time per minute of fighting.
+- Nothing about when she drinks or goes to town has changed.
+
 ## Update 97 · 27 December 2026
 
 - Faster thinking in fights: monsters are read from the game once per decision instead of up to eight times.
