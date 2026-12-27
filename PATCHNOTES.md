@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 105 · 27 December 2026
+
+- Sorceress: Blizzard is now cast at single monsters too, whenever it is ready. Glacial Spike only fills the time in between.
+- Sorceress: a lone champion now gets every damage spell she has, Meteor included, just like a unique or a boss.
+
 ## Update 104 · 27 December 2026
 
 - Potions are bought a dozen per click instead of one by one: 83 instead of 149 ms per bottle, and the healing potions go back into the belt.
