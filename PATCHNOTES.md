@@ -4,6 +4,15 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 117 · 27 December 2026
+
+- Frozen Orb gets priority against targets it can hurt. Filler spells leave time and mana for the next Orb. Strong cold resistance can still make fire the better choice.
+- The Sorceress no longer casts Static Field or Fire Ball automatically. The leveling plan keeps their points for synergies and prerequisites.
+- The Sorceress checks how fast she is actually losing life before retreating from mild poison. When she needs a cure and the portal is safe, she can go straight to town.
+- The Sorceress checks nearby enemies when choosing a dodge destination. Emergency teleports check for enemies around both possible landings.
+- The shield Barbarian is in preview. He starts with Bash, learns Howl, uses Battle Cry to weaken enemies and switches to War Cry in close quarters. His equipment priorities change as he levels.
+- Manual stash cleanup checks old starter armor and matching spare gear against protected copies on shared pages. Other characters keep their items.
+
 ## Update 116 · 27 December 2026
 
 - The Sorceress can blink sideways when the Ancients start a leap or whirlwind, even before they close to melee range.
