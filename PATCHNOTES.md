@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 116 · 27 December 2026
+
+- The Sorceress can blink sideways when the Ancients start a leap or whirlwind, even before they close to melee range.
+- She checks for danger between casts near bosses and considers the other leaders when choosing a landing spot.
+- The overlay now counts attempts and deaths per character and across runs, starting with this update.
+
 ## Update 115 · 27 December 2026
 
 - The Sorceress cuts filler casts short for Frozen Orb and reacts to a closing boss before taking damage.
