@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 104 · 27 December 2026
+
+- Potions are bought a dozen per click instead of one by one: 83 instead of 149 ms per bottle, and the healing potions go back into the belt.
+- Potions now lie on the right of the bag, which leaves more room for big finds. The first town visit moves them over once.
+- The Gidbinn quest: she looks where its carrier fell instead of waiting at the altar.
+- Aim: shots at moving monsters now follow the path the monster is really walking and stop where it stops, instead of being led too far ahead.
+
 ## Update 103 · 27 December 2026
 
 - Stash clean-up: plain white and grey items are no longer hoarded. The bot mistook every plain cap or leather armor for one the character used to wear.
