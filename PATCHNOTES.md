@@ -4,9 +4,16 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 115 · 27 December 2026
+
+- The Sorceress cuts filler casts short for Frozen Orb and reacts to a closing boss before taking damage.
+- Escape teleports skip the optional attack before takeoff.
+- Surplus low runes can now draw missing ingredients from a full slot for an upgrade. Recipe reserves and runes from Pul upwards stay protected.
+- Excess gems still go to the Gem Bag when no safe upgrade is available.
+
 ## Update 114 · 27 December 2026
 
-- The Sorceress clears enemies along her route in Act I. In Acts II–V she can travel past optional fights, including when loot is nearby. Danger checks, quest fights and dedicated clearing remain active.
+- The Sorceress clears enemies along her route in Act I. In Acts II–V she can travel past optional fights, including when loot is nearby. Danger checks and required fights stay active.
 - Approaching a boss now has its own limits so movement no longer spends attack rounds. The bot skips the reward trip to Anya when Nihlathak is visibly alive.
 
 ## Update 113 · 27 December 2026
