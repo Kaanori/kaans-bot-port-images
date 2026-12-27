@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 106 · 27 December 2026
+
+- Sorceress: she stays on her target while Blizzard rains on it, instead of jumping to another monster after every cast.
+- Sorceress: a monster's weak Blizzard no longer drives her out of the fight while her life is high. Fire is still left at once.
+- Sorceress: Meteor now falls on any monster that stands still, even a single one, between two Blizzards.
+- Meteor aims better: its real fall time in the mod is used, half of what the bot assumed before.
+- Sorceress: skill points now go into Cold Mastery once Blizzard is full, for more damage with every cold spell.
+
 ## Update 105 · 27 December 2026
 
 - Sorceress: Blizzard is now cast at single monsters too, whenever it is ready. Glacial Spike only fills the time in between.
