@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 99 · 27 December 2026
+
+- Less computing: where only her own character matters, the bot no longer goes through every stash page as well.
+- In a fight her inventory is read once per decision instead of again and again.
+- Planning the belt no longer rates everything she owns.
+- The stop key is now watched in the background, with the old check as a safety net.
+- The work readout now lists reads by kind, to find the next thing to speed up.
+
 ## Update 98 · 27 December 2026
 
 - Less computing in fights: counting her potions no longer re-rates the 2,500 items in the stash every time.
