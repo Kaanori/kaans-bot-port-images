@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 114 · 27 December 2026
+
+- The Sorceress clears enemies along her route in Act I. In Acts II–V she can travel past optional fights, including when loot is nearby. Danger checks, quest fights and dedicated clearing remain active.
+- Approaching a boss now has its own limits so movement no longer spends attack rounds. The bot skips the reward trip to Anya when Nihlathak is visibly alive.
+
 ## Update 113 · 27 December 2026
 
 - The Sorceress now checks the same safe distance when choosing where to fire after a retreat and when teleporting back for a shot at a pack leader.
