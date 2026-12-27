@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 101 · 27 December 2026
+
+- No more thinking pauses of 2 to 4 seconds in town: the whole inventory was read again for every mana potion in her bag.
+- Working out her wish list took 4.8 seconds in the test and now takes 0.2, with the same verdict on every item.
+- Planning the Horadric Cube and choosing what to sell or stash now use one look at her things as well.
+- Quests are now reported per difficulty, so a shopping trip to Normal no longer mixes up the quests of Nightmare.
+
 ## Update 100 · 27 December 2026
 
 - Refilling the belt no longer stops when she drinks a potion the moment it was moved there.
