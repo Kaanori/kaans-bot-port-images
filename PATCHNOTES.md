@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 118 · 27 December 2026
+
+- The Sorceress checks where enemies are heading and where missiles will cross her escape route. She prefers a clear path out of the crowd with room to move again.
+- A short retreat no longer ends all dodging for the fight. Under pressure she can try an alternative and interrupt a cast sequence when a new attack threatens her.
+- Frozen Orb can target the main pack again after a dodge instead of turning toward a lone pursuer. Meteor aims for the expected impact area.
+
 ## Update 117 · 27 December 2026
 
 - Frozen Orb gets priority against targets it can hurt. Filler spells leave time and mana for the next Orb. Strong cold resistance can still make fire the better choice.
