@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 108 · 27 December 2026
+
+- Sorceress: when monsters run at her, Blizzard now lands in their way, between her and them.
+- Sorceress: she now attacks and casts at monsters within 20 tiles (attacks were 34, casts 23).
+- Sorceress: Charged Bolt is cast from 10 tiles again instead of 16, so more of its bolts hit.
+- The game's own mouse pointer stays visible after a restart as well.
+
 ## Update 107 · 27 December 2026
 
 - Sorceress: hopping away from a pack leader, she lands where she can still shoot it, instead of hopping straight back.
