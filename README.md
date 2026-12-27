@@ -23,7 +23,7 @@ As of 27 December 2026 (bot update 99). What each update changed is in the
   25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
 - A Warlock started at level 1 on 25 December 2026 at 22:11 and has finished all three difficulties too: Normal at 04:51 the
   next morning, Nightmare at 13:58, and Baal in Hell at 23:19 on 26 December 2026, at level 96.
-- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51, finished Normal at 06:23 the next morning without a single death, and is level 49 in Act 5 of Nightmare.
+- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51, finished Normal at 06:23 the next morning without a single death, and is level 49 in Act 1 of Nightmare.
 - The Necromancer plays the Iron Golem build with a large army of skeletons, mages and revived monsters. The Warlock fights with Miasma Chains
   and Abyss, and with the demons his items let him summon.
 - The Sorceress begins with Charged Bolt and Nova; Blizzard, Meteor and Frozen Orb are planned for later levels.
