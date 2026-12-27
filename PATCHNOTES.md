@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 110 · 27 December 2026
+
+- Sorceress: she swaps her Act 1 archer for a melee mercenary from Act 2 with the Might aura, who stands in front.
+- All of the old mercenary's gear goes into the stash before the swap, and back onto him if anything goes wrong.
+- Every jewel is picked up now, just like runes, gems and orbs.
+
 ## Update 109 · 27 December 2026
 
 - Helpful shrines are now used while teleporting too; until now she hopped past every one of them.
