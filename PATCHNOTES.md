@@ -4,6 +4,16 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 93 · 27 December 2026
+
+- The Sorceress no longer teleports out of a pack while her life is high: she stays in and casts Nova.
+- If she does step back with plenty of life, she walks instead of spending mana on Teleport.
+- In Normal she stands in stray lightning while healthy, instead of hopping away from every bolt.
+- She keeps enough mana for a whole fight before teleporting onwards.
+- Nova is now cast from 8 tiles instead of 5.
+- Nearly broken ethereal gear is no longer put on, and gets replaced before it breaks.
+- Still leaves at once when her life drops fast, or next to exploding monsters.
+
 ## Update 92 · 27 December 2026
 
 - With enough life and mana she stands her ground against ghosts and other mana drainers instead of teleporting in and out.
