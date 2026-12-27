@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 126 · 27 December 2026
+
+- When a travel Teleport finishes without moving the character, the bot tries a walking step before another jump from that spot. Emergency teleports still work independently.
+- After a blocked retreat, a healthy Nova Sorceress can attack before teleporting away from a single ordinary attacker. Immediate threats still take priority.
+- Quest timing now keeps earlier splits visible when objectives are completed out of order. Personal bests are labeled separately when a split is missing.
+
 ## Update 125 · 27 December 2026
 
 - The Sorceress first checks whether she can dodge on foot in six steps or fewer. Teleport remains available when the short route is unsafe or too slow.
