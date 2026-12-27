@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 113 · 27 December 2026
+
+- The Sorceress now checks the same safe distance when choosing where to fire after a retreat and when teleporting back for a shot at a pack leader.
+- If walking fails, a fallback teleport also respects that distance.
+- When safe, she prefers a landing within spell range. At low life, getting away still comes first.
+
 ## Update 112 · 27 December 2026
 
 - Each class now selects its own movement, combat and safety rules. Emergency thresholds stay unchanged.
