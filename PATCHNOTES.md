@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 95 · 27 December 2026
+
+- Faster casting: the pause before a spell cast on the spot is down from 50 to 20 ms.
+- With at least half her mana the Sorceress no longer stands waiting for shots in flight to land: she takes the next enemy or fires again.
+- Below half mana she saves her casts as before.
+- New timing readout, so the time spent on keys and clicks can finally be measured.
+
 ## Update 94 · 27 December 2026
 
 - Big packs: she casts Nova at once at whatever is in range, instead of waiting for one target to come closer.
