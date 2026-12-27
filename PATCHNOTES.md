@@ -4,11 +4,16 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 122 · 27 December 2026
+
+- Meteorb can cast Frozen Orb at one or two nearby targets while Meteor is unavailable against a cold-resistant enemy. She favors shots through the pack.
+- The startup check now accepts both Nova leveling paths. Each path includes the plan for the next stage and checks readiness before a reset.
+
 ## Update 121 · 27 December 2026
 
 - Two optional Sorceress builds are available from level 75. NovaOrb uses Nova up close and Frozen Orb at range. NovaES uses Energy Shield and keeps a 25% mana reserve for defense.
 - Each Nova build has its own skill plan and gear priorities, including charms and mercenary equipment. Neither build falls back to staff attacks.
-- Meteorb remains the default. Two optional progression paths, MeteorbBisNovaOrb and MeteorbBisNovaES, check skill points, equipment and reset availability before using Akara’s reward. They keep the current build while requirements are missing.
+- Meteorb remains the default. The two new leveling paths are still blocked by startup validation. No characters have been respecced.
 
 ## Update 120 · 27 December 2026
 
