@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 94 · 27 December 2026
+
+- Big packs: she casts Nova at once at whatever is in range, instead of waiting for one target to come closer.
+- Switching targets no longer delays her next cast.
+- She no longer sidesteps monsters that throw lightning when hit while her life is high and steady (Normal).
+- A unique or champion next to her is no reason to back off anymore as long as her life holds.
+- Named bosses, act bosses and the emergency exit work as before.
+
 ## Update 93 · 27 December 2026
 
 - The Sorceress no longer teleports out of a pack while her life is high: she stays in and casts Nova.
