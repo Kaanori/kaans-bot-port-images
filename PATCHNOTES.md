@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 125 · 27 December 2026
+
+- The Sorceress first checks whether she can dodge on foot in six steps or fewer. Teleport remains available when the short route is unsafe or too slow.
+- A clear next landing can stay on course when enemies appear farther ahead. Each landing is checked again for immediate danger.
+- When replanning a teleport route to the same destination within three seconds, the bot remembers threats from the previous search to reduce backtracking.
+
 ## Update 124 · 27 December 2026
 
 - The Sorceress now checks for an escape route up to 12 walkable steps beyond a retreat spot. She can follow bends and avoids blocked corners.
