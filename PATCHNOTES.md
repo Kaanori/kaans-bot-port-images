@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 103 · 27 December 2026
+
+- Stash clean-up: plain white and grey items are no longer hoarded. The bot mistook every plain cap or leather armor for one the character used to wear.
+- The ones already in the stash are sold on the next visits to town. Finished runewords and bases for a planned runeword stay.
+- Sorceress: mana, mana regeneration and elemental damage now count for much more when she picks her gear.
+- Overlay: the quest times no longer flicker or disappear while a game panel is open, and the task tree at the top is gone (the plan at the bottom right shows the same).
+- Groundwork for better aim at moving monsters: the bot now records where a target was really heading.
+
 ## Update 102 · 27 December 2026
 
 - Found and fixed the thinking pause of almost 3 seconds at the end of every town visit.
