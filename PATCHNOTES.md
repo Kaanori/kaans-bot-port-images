@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 121 · 27 December 2026
+
+- Two optional Sorceress builds are available from level 75. NovaOrb uses Nova up close and Frozen Orb at range. NovaES uses Energy Shield and keeps a 25% mana reserve for defense.
+- Each Nova build has its own skill plan and gear priorities, including charms and mercenary equipment. Neither build falls back to staff attacks.
+- Meteorb remains the default. Two optional progression paths, MeteorbBisNovaOrb and MeteorbBisNovaES, check skill points, equipment and reset availability before using Akara’s reward. They keep the current build while requirements are missing.
+
 ## Update 120 · 27 December 2026
 
 - The Sorceress looks several steps beyond a dodge or teleport before choosing where to land. When two spots are safe, she prefers room to move away from the pack or escape sideways.
