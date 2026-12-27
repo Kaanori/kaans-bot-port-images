@@ -4,6 +4,20 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 91 · 27 December 2026
+
+- After a trip to town she goes back through her own portal instead of walking all the way.
+- Blood Raven: her minions die first, then she does.
+- No more running from a harmless Frost Nova, only from one that would really hurt.
+- Walking paths keep to the middle of rooms and corridors instead of hugging the walls.
+- Charged Bolt is for packs and close range, a single enemy far away gets one well aimed bolt.
+- After missed casts she aims beside the target, then steps closer.
+- Nova is cast from closer up, right where it hits the most.
+- Early on, gear with bonuses to her main skill counts for more.
+- Potions are bought on the first talk with Akara.
+- Shorter mouse pauses before casts.
+- Monster life bars in the overlay move smoothly now.
+
 ## Update 90 · 27 December 2026
 
 - Sorceress: attacks every enemy she can see on screen, from further away.
