@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 102 · 27 December 2026
+
+- Found and fixed the thinking pause of almost 3 seconds at the end of every town visit.
+- The belt is now refilled earlier between fights, when no monster is near, so it runs dry less often in the middle of one.
+- Checking what may stand around her during an open order costs far less: it looks at the monsters first.
+- The log now counts how many spells really go off in each burst, to find out whether she can cast faster.
+
 ## Update 101 · 27 December 2026
 
 - No more thinking pauses of 2 to 4 seconds in town: the whole inventory was read again for every mana potion in her bag.
