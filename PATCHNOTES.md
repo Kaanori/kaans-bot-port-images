@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 92 · 27 December 2026
+
+- With enough life and mana she stands her ground against ghosts and other mana drainers instead of teleporting in and out.
+- Same for archers: stepping back from them gained nothing, so now she stays and casts.
+- With Nova ready, a pack leader far away no longer makes her back off from plain monsters.
+- Prepared for level 26: Blizzard and Meteor will fall where most enemies stand.
+
 ## Update 91 · 27 December 2026
 
 - After a trip to town she goes back through her own portal instead of walking all the way.
