@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 111 · 27 December 2026
+
+- Meteor and Blizzard now use a chilled enemy’s current speed when aiming ahead.
+- A newly hired mercenary can get his weapon from the stash on the same visit. Equipping an empty slot skips a 200 ms wait.
+- The bot fills the mana column from the bag before buying healing potions in bulk.
+- When sorting the bag, the bot takes a shorter route if every item ends up in exactly the same place.
+
 ## Update 110 · 27 December 2026
 
 - Sorceress: she swaps her Act 1 archer for a melee mercenary from Act 2 with the Might aura, who stands in front.
