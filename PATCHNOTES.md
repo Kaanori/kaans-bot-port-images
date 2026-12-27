@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 97 · 27 December 2026
+
+- Faster thinking in fights: monsters are read from the game once per decision instead of up to eight times.
+- In a test with 25 enemies, choosing a target went from 23 to 8 ms.
+- The work readout now lists time spent holding keys and clicks separately, so real computing time is visible.
+- New measurement: does Glacial Spike's burst also hurt the enemies next to its target?.
+
 ## Update 96 · 27 December 2026
 
 - Shorter town visits: buying potions takes much less time per bottle.
