@@ -16,14 +16,14 @@ Gamescope window. It needs no script engine and no scripts folder.
 
 ## State
 
-As of 27 December 2026 (bot update 119). What each update changed is in the
+As of 27 December 2026 (bot update 120). What each update changed is in the
 [patch notes](PATCHNOTES.md).
 
 - A summoner Necromancer started at level 1 with it and has finished Normal, Nightmare and Hell. Baal died in Hell on
   25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
 - A Warlock started at level 1 on 25 December 2026 at 22:11 and has finished all three difficulties too: Normal at 04:51 the
   next morning, Nightmare at 13:58, and Baal in Hell at 23:19 on 26 December 2026, at level 96.
-- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51, finished Normal at 06:23 the next morning without a single death, finished Nightmare at 16:09 on 27 December and is level 81 in Act 1 of Hell.
+- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51, finished Normal at 06:23 the next morning without a single death, finished Nightmare at 16:09 on 27 December and reached level 82 in the Den of Evil on Hell.
 - The Necromancer plays the Iron Golem build with a large army of skeletons, mages and revived monsters. The Warlock fights with Miasma Chains
   and Abyss, and with the demons his items let him summon.
 - The Sorceress started with Charged Bolt and Nova, used Blizzard and Meteor from level 26, then switched to Frozen Orb and Meteor at level 75.

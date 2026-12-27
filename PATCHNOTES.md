@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 120 · 27 December 2026
+
+- The Sorceress looks several steps beyond a dodge or teleport before choosing where to land. When two spots are safe, she prefers room to move away from the pack or escape sideways.
+- A narrow passage remains an option when it is the only safe way out.
+
 ## Update 119 · 27 December 2026
 
 - On the way through the Blood Moor in Hell, the Sorceress focuses on enemies blocking her route and immediate threats. She still clears the Den of Evil.
