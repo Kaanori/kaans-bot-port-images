@@ -23,7 +23,7 @@ As of 27 December 2026 (bot update 98). What each update changed is in the
   25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
 - A Warlock started at level 1 on 25 December 2026 at 22:11 and has finished all three difficulties too: Normal at 04:51 the
   next morning, Nightmare at 13:58, and Baal in Hell at 23:19 on 26 December 2026, at level 96.
-- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51 and is level 46 in Act 5 of Normal.
+- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51 finished Normal at 06:23 the next morning without a single death, and is level 49 in Act 1 of Nightmare.
 - The Necromancer plays the Iron Golem build with a large army of skeletons, mages and revived monsters. The Warlock fights with Miasma Chains
   and Abyss, and with the demons his items let him summon.
 - The Sorceress begins with Charged Bolt and Nova; Blizzard, Meteor and Frozen Orb are planned for later levels.
@@ -133,7 +133,7 @@ Changed on top of them:
 | Mod | `ReimaginedKaan5x`, made from Reimagined 3.1.0 | The bot checks the mod's tables at the start and refuses any other mod, plain Reimagined included. |
 | Without mods | Early testing | So far one Necromancer has been played from level 1 through the Den of Evil; nothing beyond that has been tried. |
 | Monster density | Any whole multiple of Reimagined's own | 2× is played. |
-| Class | Necromancer, Warlock, Sorceress | The Necromancer and the Warlock have played through all three difficulties. The Sorceress is on her first playthrough, in Normal. |
+| Class | Necromancer, Warlock, Sorceress | The Necromancer and the Warlock have played through all three difficulties. The Sorceress has finished Normal and is in Nightmare now. |
 | System | Linux with Proton and Gamescope | Played with Proton-CachyOS 11.0 and Gamescope 3.17.0. The bot does not run on Windows. |
 | Screen | 3840 × 2160 at 60 Hz | Other sizes are untested. |
 | Online play | No | Offline single player only. |
