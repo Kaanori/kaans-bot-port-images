@@ -21,12 +21,14 @@ As of 27 December 2026 (bot update 91). What each update changed is in the
 
 - A summoner Necromancer started at level 1 with it and has finished Normal, Nightmare and Hell. Baal died in Hell on
   25 December 2026 at 21:55, with her at level 97. She died a few times on the way.
-- A Warlock is being played now. He started at level 1 on 25 December 2026 at 22:11 and finished Normal at 04:51 the next
-  morning. He beat Baal in Nightmare on 26 December 2026 at 13:58 and is level 17 in Act 1 of Hell.
-- She plays the Iron Golem build with a large army of skeletons, mages and revived monsters. He fights with Miasma Chains
+- A Warlock started at level 1 on 25 December 2026 at 22:11 and has finished all three difficulties too: Normal at 04:51 the
+  next morning, Nightmare at 13:58, and Baal in Hell at 23:19 on 26 December 2026, at level 96.
+- A Sorceress is being played now. She started at level 1 on 26 December 2026 at 23:51 and is level 17 in Act 1 of Normal.
+- The Necromancer plays the Iron Golem build with a large army of skeletons, mages and revived monsters. The Warlock fights with Miasma Chains
   and Abyss, and with the demons his items let him summon.
+- The Sorceress begins with Charged Bolt and Nova; Blizzard, Meteor and Frozen Orb are planned for later levels.
 - The other classes have no module yet.
-- The rewrite is not finished. Doorways and gaps he could shoot through are not always recognised; work on that goes on.
+- The rewrite is not finished. Doorways and gaps a character could shoot through are not always recognised; work on that goes on.
 
 ## Release
 
@@ -131,7 +133,7 @@ Changed on top of them:
 | Mod | `ReimaginedKaan5x`, made from Reimagined 3.1.0 | The bot checks the mod's tables at the start and refuses any other mod, plain Reimagined included. |
 | Without mods | Early testing | So far one Necromancer has been played from level 1 through the Den of Evil; nothing beyond that has been tried. |
 | Monster density | Any whole multiple of Reimagined's own | 2× is played. |
-| Class | Necromancer, Warlock | The Necromancer has played through all three difficulties. The Warlock has finished Normal and Nightmare and is in Hell. |
+| Class | Necromancer, Warlock, Sorceress | The Necromancer and the Warlock have played through all three difficulties. The Sorceress has just started, in Act 1 of Normal. |
 | System | Linux with Proton and Gamescope | Played with Proton-CachyOS 11.0 and Gamescope 3.17.0. The bot does not run on Windows. |
 | Screen | 3840 × 2160 at 60 Hz | Other sizes are untested. |
 | Online play | No | Offline single player only. |
