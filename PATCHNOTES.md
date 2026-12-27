@@ -4,6 +4,12 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 109 · 27 December 2026
+
+- Helpful shrines are now used while teleporting too; until now she hopped past every one of them.
+- A shrine she was interrupted at is tried again instead of being given up for good.
+- Sorceress: Blizzard now goes at the group first, not at a single monster standing apart.
+
 ## Update 108 · 27 December 2026
 
 - Sorceress: when monsters run at her, Blizzard now lands in their way, between her and them.
