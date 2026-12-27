@@ -4,6 +4,14 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 124 · 27 December 2026
+
+- The Sorceress now checks for an escape route up to 12 walkable steps beyond a retreat spot. She can follow bends and avoids blocked corners.
+- She gives recently rejected destinations lower priority while keeping the last available escape open.
+- A healthy Sorceress using Nova can hold her ground against approaching groups. She checks spell range before stepping closer.
+- Starting a new game clears the previous game’s retreat history.
+- An optional Linux movement mode is ready for testing. It stays off by default.
+
 ## Update 123 · 27 December 2026
 
 - Early Charged Bolt and Nova Sorceresses now check whether gold and loot can pay for mana potions before settling for staff attacks.
