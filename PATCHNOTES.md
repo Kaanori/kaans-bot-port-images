@@ -4,6 +4,16 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 107 · 27 December 2026
+
+- Sorceress: hopping away from a pack leader, she lands where she can still shoot it, instead of hopping straight back.
+- Heavy shots such as a Blood Lord's fireball now interrupt her casting, so she steps aside before the hit, not after it.
+- Sorceress: monsters she has frozen get a Meteor at once.
+- Sorceress: from level 1 to 25 skill points go into the main attack first, for faster early levels.
+- Overlay: teleport waypoints vanish once she has passed them.
+- The game's own mouse pointer is now visible while the bot plays.
+- Overlay: the life and mana arcs sit further apart and no longer cover the character.
+
 ## Update 106 · 27 December 2026
 
 - Sorceress: she stays on her target while Blizzard rains on it, instead of jumping to another monster after every cast.
