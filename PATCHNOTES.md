@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 96 · 27 December 2026
+
+- Shorter town visits: buying potions takes much less time per bottle.
+- The Horadric Cube is no longer taken out for just a few gems, only once there are 10 or more.
+- If the shots in the air are enough and nothing else is in range, the Sorceress walks on instead of firing again.
+- Uniques, champions and summoners are still shot until they are down.
+
 ## Update 95 · 27 December 2026
 
 - Faster casting: the pause before a spell cast on the spot is down from 50 to 20 ms.
