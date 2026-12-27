@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 100 · 27 December 2026
+
+- Refilling the belt no longer stops when she drinks a potion the moment it was moved there.
+- Fewer single reads of the game: two kinds of read-ahead can now be kept at the same time.
+- Her wish list is worked out from one look at her things instead of several.
+- Long thinking pauses in town are now written to the log with the chore they happened in, so they can be fixed next.
+
 ## Update 99 · 27 December 2026
 
 - Less computing: where only her own character matters, the bot no longer goes through every stash page as well.
