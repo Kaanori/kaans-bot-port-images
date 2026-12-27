@@ -4,6 +4,11 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 123 · 27 December 2026
+
+- Early Charged Bolt and Nova Sorceresses now check whether gold and loot can pay for mana potions before settling for staff attacks.
+- The return trip still requires a portal and respects potion recovery time and the 90-second limit between trips.
+
 ## Update 122 · 27 December 2026
 
 - Meteorb can cast Frozen Orb at one or two nearby targets while Meteor is unavailable against a cold-resistant enemy. She favors shots through the pack.
