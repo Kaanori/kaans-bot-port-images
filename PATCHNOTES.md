@@ -4,6 +4,13 @@
 
 Every update of the bot, the newest first. The dates are those on which the notes were written, in German time.
 
+## Update 112 · 27 December 2026
+
+- Each class now selects its own movement, combat and safety rules. Emergency thresholds stay unchanged.
+- Only the chosen class module starts. Meteor, corpse explosions and chain tactics are loaded for the builds that use them.
+- Sorceress, Necromancer and Warlock have independent equipment weights and can request recipes from the shared item catalog.
+- Iron Golem shield reserves stay protected even when another class is playing.
+
 ## Update 111 · 27 December 2026
 
 - Meteor and Blizzard now use a chilled enemy’s current speed when aiming ahead.
